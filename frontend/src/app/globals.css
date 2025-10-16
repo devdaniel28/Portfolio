@@ -125,4 +125,15 @@ section {
     margin: 1rem 0;
     text-align: center;
   }
+
+  #contact {
+    text-align: center;
+    margin: 2rem 0;
+}
+
+#contact nav {
+  display: flex;
+  flex-wrap: wrap;
+  place-content: center center;
+}
 }

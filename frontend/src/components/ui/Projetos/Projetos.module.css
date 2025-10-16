@@ -48,10 +48,12 @@
     display: flex;
     gap: 0.2rem;
     background: #e0ecf0;
+    place-content: center center;
+
 
     padding: 0.2rem;
-    width: 40%;
-
+    width: 35%;
+    height: 10%;
     border-radius: 8px;
 }
 
