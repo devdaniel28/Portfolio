@@ -50,12 +50,6 @@ export default function Home() {
                 <CssSvg/>
           </Projetos>
 
-          <Projetos codegh='https://github.com/devdaniel28/GET-Calculator' link='https://getcalculator01.netlify.app/' title='GET Calculator' desq='Uma calculadora que calcula o GET(Gasto Energético Total) de uma pessoa, podendo escolher o sexo, idade, peso e altura.' img='domain.svg'>
-            <JavaScriptSvg/>
-              <HtmlSvg/>
-                <CssSvg/>
-          </Projetos>
-
           <Projetos codegh='https://github.com/devdaniel28/ageChecker' link='https://agechecker01.netlify.app/' title='Age Checker' desq='Um verificador de idade que dis quantos anos e meses de idade você tem.' img='domain.svg'>
             <JavaScriptSvg/>
               <HtmlSvg/>
