@@ -61,6 +61,11 @@ export default function Home() {
               <HtmlSvg/>
                 <CssSvg/>
           </Projetos>
+          <Projetos codegh='https://github.com/devdaniel28/IPConverter' link='https://converterip.vercel.app/' title='Ip Converter' desq='Um site que pega os ips é tranformas em binario usando manipulação de array no JavaScript' img='domain.svg'>
+              <JavaScriptSvg/>
+               <HtmlSvg/>
+                <CssSvg/>
+          </Projetos>
         </article>
       </section>
 
