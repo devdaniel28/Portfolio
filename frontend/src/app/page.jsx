@@ -61,10 +61,17 @@ export default function Home() {
               <HtmlSvg/>
                 <CssSvg/>
           </Projetos>
+
           <Projetos codegh='https://github.com/devdaniel28/IPConverter' link='https://converterip.vercel.app/' title='Ip Converter' desq='Um site que pega os ips é tranformas em binario usando manipulação de array no JavaScript' img='domain.svg'>
               <JavaScriptSvg/>
                <HtmlSvg/>
                 <CssSvg/>
+          </Projetos>
+
+          <Projetos codegh='https://github.com/devdaniel28/timeManager' link='https://time-manager01.vercel.app/' title='Timer Manage' desq='Um site no qual tem conometro é timer junto do relogio mundial' img='domain.svg'>
+              <JavaScriptSvg/>
+                <CssSvg/>
+                  <ReactSvg/>
           </Projetos>
         </article>
       </section>
