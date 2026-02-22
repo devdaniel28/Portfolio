@@ -1,0 +1,14 @@
+.projects article{
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  scroll-margin: 4rem 0;
+
+  border: 1px #3a3a3a solid;
+  border-radius: 10px;
+}
+
+.projects h3 {
+  font-size: 35pt;
+  text-align: center;
+}

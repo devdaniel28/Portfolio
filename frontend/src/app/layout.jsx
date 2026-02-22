@@ -3,6 +3,8 @@ import "./globals.css";
 
 //! Components
 import Header from "@/components/layout/Header/Header";
+import ToPresent from "@/components/ui/ToPresent/ToPresent";
+import Contact from "@/components/layout/Contact/Contact";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -31,7 +33,9 @@ export default function RootLayout({ children }) {
         className={`${funnelDisplay.variable} antialiased`}
       >
         <Header />
-          {children}
+          <ToPresent/>
+            {children}
+          <Contact/>
       </body>
     </html>
   );

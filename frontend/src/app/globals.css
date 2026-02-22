@@ -16,29 +16,6 @@ section {
   margin: 0 4vw;
 }
 
-#topresent {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-
-  margin: 5vh 1vw;
-}
-
-#img_about {
-  border-radius: 48%;
-}
-
-#topresent h2, #about h2, #contact h2{
-  font-size: 35pt;
-  margin: 0.8;
-}
-
-#topresent p {
-  width: 80%;
-  text-align: center;
-}
-
 #about {
   display: flex;
   flex-direction: column;
@@ -55,16 +32,9 @@ section {
   background: #3a3a3a;
 }
 
-#projects article{
-  display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
-  scroll-margin: 4rem 0;
-}
-
-#projects h3 {
-  font-size: 35pt;
-  text-align: center;
+#about h2 {
+    font-size: 32pt;
+    margin: 0;
 }
 
 #skills {
@@ -95,15 +65,7 @@ section {
   height: 90px;
 }
 
-#contact {
-    text-align: center;
-    margin: 2rem 0;
-}
 
-#contact nav {
-  display: flex;
-  place-content: center center;
-}
 
 @media only screen and (max-width: 850px) {
   #topresent h2, #about h2, #contact h2{
@@ -125,15 +87,4 @@ section {
     margin: 1rem 0;
     text-align: center;
   }
-
-  #contact {
-    text-align: center;
-    margin: 2rem 0;
-}
-
-#contact nav {
-  display: flex;
-  flex-wrap: wrap;
-  place-content: center center;
-}
 }
