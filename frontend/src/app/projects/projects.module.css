@@ -1,14 +1,23 @@
 .projects article{
   display: flex;
   flex-direction: row;
+  place-content: center center;
   flex-wrap: wrap;
   scroll-margin: 4rem 0;
-
-  border: 1px #3a3a3a solid;
-  border-radius: 10px;
 }
 
 .projects h3 {
   font-size: 35pt;
   text-align: center;
+}
+
+@media only screen and (max-width: 850px) {
+  .projects article{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+
+    scroll-margin: 4rem 0;
+  }
 }

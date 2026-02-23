@@ -3,15 +3,17 @@
     background: #3a3a3a;
     box-sizing: border-box;
     border-radius: 12px;
+    
 
     padding: 0.5rem;
     margin: 1rem;
 
-    transition: all 0.5s ease;
+    transition: all 0.3s ease;
 }
 
 .link_button:hover {
     opacity: 0.8;
+    outline: 4px solid rgba(255, 255, 255, 0.3);
 }
 
 .link_button a {
@@ -39,7 +41,5 @@
 
         padding: 0.5rem;
         margin: 0.5rem;
-
-        transition: all 0.5s ease;
     }
 }

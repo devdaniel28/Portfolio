@@ -9,3 +9,14 @@
 .progress p {
     font-size: 18pt;
 }
+
+.progress progress {
+    -webkit-appearance: none;   
+    -moz-appearance: none;
+    appearance: none; 
+
+    border-radius: 10px;
+
+    width: 80%;
+    height: 20px;
+}

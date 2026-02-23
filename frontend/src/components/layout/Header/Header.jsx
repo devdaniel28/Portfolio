@@ -25,7 +25,6 @@ export default function Header() {
                 <Nav link='#about' text='Sobre'/>
                   <Nav link='#skills' text='Skills'></Nav>
                     <Nav link='projects' text='Projetos'></Nav>
-                      <Nav link='#contact' text='Contato'></Nav>
               </nav>
         </header>
     )

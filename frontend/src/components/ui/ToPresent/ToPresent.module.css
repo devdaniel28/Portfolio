@@ -8,7 +8,12 @@
 }
 
 .img_about {
-  border-radius: 48%;
+  border-radius: 50%;
+  transition: all 0.3s;
+}
+
+.img_about:hover {
+  outline: 4px solid rgba(255, 255, 255, 0.3);
 }
 
 .topresent h2, #about h2, #contact h2{

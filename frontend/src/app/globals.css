@@ -65,21 +65,10 @@ section {
   height: 90px;
 }
 
-
-
 @media only screen and (max-width: 850px) {
   #topresent h2, #about h2, #contact h2{
     font-size: 20pt;
     margin: 0.8;
-  }
-
-  #projects article{
-    display: flex;
-    flex-direction: column;
-    flex-wrap: wrap;
-    justify-content: center;
-
-    scroll-margin: 4rem 0;
   }
 
   #skills h2 {

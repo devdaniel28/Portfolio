@@ -7,12 +7,7 @@ export function ProgressBar({valuebar}) {
     return (
         <span className={styles.progress}>
             <p>{Percentage}</p>
-                <div style={{
-                    width: `${valueBar}%`,
-                    height: '15px',
-                    background: '#e0ecf0',
-                    borderRadius: '12px',
-                }} />
-        </span>
+                <progress value={valueBar} max={100}></progress>
+        </span> 
     )
 }
